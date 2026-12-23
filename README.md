@@ -10,3 +10,14 @@
 ![Input message from user](screenshots/message.png)
 ## Agent's Response:
 ![Response](screenshots/response.png)
+
+## Chapters
+
+1. **`1-BasicAgents/`** - a single search agent (`simpleagents.py`) and a
+   web + finance agent team (`multiagents.py`).
+2. **`2-BusinessDataAnalyst/`** - an agent with a real job: it answers
+   business questions (top product, best customer, growth, returns) by
+   computing from any sales CSV, is measured against a fixed benchmark
+   with a pass standard, and learns from its specific mistakes until it
+   meets that standard. No API key needed:
+   `cd 2-BusinessDataAnalyst && python -m data_analyst`.
